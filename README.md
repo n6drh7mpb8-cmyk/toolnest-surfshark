@@ -9,7 +9,7 @@ A responsive static website prepared for GitHub Pages.
 - `404.html` – not-found page
 
 ## Before publishing
-1. Replace every `REPLACE-WITH-YOUR-EMAIL` placeholder in `index.html` and `privacy.html` / `disclosure.html` with an email address you control.
+1. The contact email has been filled in as provided. Confirm you are happy for it to be publicly visible.
 2. Check that the Surfshark referral URL in `index.html` is still your current personal link.
 3. Read and adapt the privacy policy to your actual setup and legal circumstances. If you add analytics, forms, advertising pixels, embedded media or other tracking, update the policy and implement any required consent controls before using them.
 4. Do not describe this site as Surfshark's official website. Keep the affiliate disclosure visible.
